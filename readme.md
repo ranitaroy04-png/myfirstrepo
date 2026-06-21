@@ -46,3 +46,6 @@ This project is licensed under the MIT License. See LICENSE for details.
 ## Contact
 
 For questions, open an issue or contact the repository owner.
+
+this is my new config.
+sert
